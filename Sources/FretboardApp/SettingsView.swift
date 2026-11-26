@@ -51,7 +51,7 @@ struct SettingsView: View {
         card("Machine") { cutter }
         card("Board cutter") { boardCutter }
         card("Fender nut slot") { nutSlot }
-        card("KerfLine") { controller }
+        card("SwarfGRBL") { controller }
     }
 
     /// The board job's passes and the inlay cutter.
@@ -68,14 +68,14 @@ struct SettingsView: View {
         card("Inlay image trace") { trace }
     }
 
-    // MARK: KerfLine
+    // MARK: SwarfGRBL
 
     private var controller: some View {
         VStack(alignment: .leading, spacing: 6) {
             TextField(GCodeHub.defaultURL, text: $hubURL)
                 .textFieldStyle(.roundedBorder)
                 .font(.system(size: 12, design: .monospaced))
-            Text("Where the SEND buttons deliver G-code. Leave empty if the KerfLine hub runs on this Mac.")
+            Text("Where the SEND buttons deliver G-code. Leave empty if the SwarfGRBL hub runs on this Mac.")
                 .font(Theme.heading(10.5)).foregroundStyle(Theme.dim).fixedSize(horizontal: false, vertical: true)
         }
     }
